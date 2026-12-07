@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: warehouse-inventory-optimizer
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/state
+    envVars:
+      - key: SEED_PRESET
+        value: "1"

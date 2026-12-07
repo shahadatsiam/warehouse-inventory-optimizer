@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.exe
+warehouse_optimizer
+data/
+docs/
+tests/
+.git/
+.superpowers/
+start_dashboard.bat
